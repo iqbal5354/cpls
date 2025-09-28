@@ -1,4 +1,4 @@
-const ADMIN_WA = "6281234567890"; // ganti dengan nomor admin tujuan
+const ADMIN_WA = "6287777450322"; // ganti dengan nomor admin tujuan
 
 const providerEl = document.getElementById('provider');
 const nominalEl = document.getElementById('nominal');
